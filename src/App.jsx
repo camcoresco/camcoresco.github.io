@@ -36,7 +36,7 @@ function App() {
           </a>
 
           <a
-            href="https://github.com/ccordoba464"
+            href="https://github.com/camcoresco"
             target="_blank"
             className="no-underline hover:text-zinc-600"
           >
@@ -280,7 +280,7 @@ function App() {
               </a>
 
               <a
-                href="https://github.com/ccordoba464/a3-camilo-cordobaescobar"
+                href="https://github.com/camcoresco/a3-camilo-cordobaescobar"
                 target="_blank"
                 className="project-a project"
               >
@@ -312,7 +312,7 @@ function App() {
               <FontAwesomeIcon icon={faGithub} className="icon" />
             </a>
             <a
-              href="https://github.com/ccordoba464"
+              href="https://github.com/camcoresco"
               target="_blank"
               className="a"
             >
